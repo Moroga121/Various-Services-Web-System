@@ -1,0 +1,50 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Maestra_Principal.master.cs" Inherits="Proyecto_Admin_BD.Maestra_Principal" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" />
+    <title></title>
+    <link href="Principal_style.css" rel="stylesheet" />
+
+    <asp:ContentPlaceHolder ID="headContent" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <nav class="nav">
+            <div class="nav-left-group">
+                <div id="Links" class="nav-menu">
+                    <ul>
+                        <li>
+                            <a href="/FRM_Principal.aspx" class="link">
+                                <img src="imagenes/home.png" alt="Imagen Home" class="nav-home" />
+                            </a>
+                            <ul>
+                                <li><a runat="server" id="link_ofrecer_serv" href="FRM_OfrecerServicios.aspx">Ofrecer Servicios</a></li>
+                                <li><a runat="server" id="link_solicitar_serv" href="FRM_SolicitarServicio.aspx">Solicitar Servicio</a></li>
+                                <li><a runat="server" id="link_solicitudes" href="FRM_ManejoSolicitudes.aspx">Solicitudes</a></li>
+                                <li><a runat="server" id="link_calificaciones" href="FRM_Calificaciones.aspx">Calificaciones</a></li>
+                                <li><a runat="server" id="link_mi_perfil" href="FRM_MiPerfil.aspx">Mi Perfil</a></li>
+                              
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="nav-logo">
+                    <img src="imagenes/logo_f.jpg" alt="Logo del sitio" class="nav-logo" />
+                </div>
+            </div>
+
+            <div id="Botones" class="nav-button">
+                <asp:Button CssClass="btn" ID="btn_iniciar_sesion" runat="server" Text="Iniciar Sesion" OnClick="btn_iniciar_sesion_Click" />
+                <asp:Button CssClass="btn" ID="btn_cerrar_sesion" runat="server" Text="Cerrar Sesion" OnClick="btn_cerrar_sesion_Click" />
+                <asp:Button CssClass="btn" ID="btn_administrar" runat="server" Text="Administrar" OnClick="btn_administrar_Click" />
+            </div>
+        </nav>
+        <div class="Maincontent">
+            <!-- CONTENIDO CAMBIANTE -->
+            <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+        </div>
+    </form>
+</body>
+</html>

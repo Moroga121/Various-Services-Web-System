@@ -1,0 +1,285 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Britannic;
+}
+
+body {
+    background: white;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+.Maincontent {
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 80px);
+    padding: 20px;
+}
+
+.nav {
+    position: fixed;
+    top: 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100px;
+    line-height: 100px;
+    background: #0e131e;
+    z-index: 100;
+}
+
+
+.nav-logo {
+    padding-top: 20px;
+    margin-right: 0;
+
+    width: 12vw;
+    height: auto;
+ 
+}
+.nav-home {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+
+.nav-left-group {
+    display: flex; 
+    gap: 5px; 
+}
+/* Estilos para el menú principal */
+.nav-menu ul {
+    list-style: none;
+    display: flex;
+    width:100px;
+    margin-top: 3vh;
+    margin-right: 10px;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+   
+}
+
+    .nav-menu ul li {
+        position: relative;
+    }
+
+        .nav-menu ul li a.link {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100px; 
+            height: 100px;
+            padding: 0;
+        }
+
+            .nav-menu ul li a.link:hover {
+                background-color: #110e21;
+            }
+
+    /* Estilos para el sub-menú (la lista desplegable) */
+    .nav-menu ul ul {
+        display: none;
+        position: absolute;
+        top: 75%;
+        left: 0;
+        background-color: #464664;
+        min-width: 100px;
+        box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+        z-index: 101;
+    }
+
+    
+        .nav-menu ul ul li {
+            width: 100%;
+        }
+
+            .nav-menu ul ul li a {
+                color: white;
+                padding: 7px 8px;
+                text-decoration: none;
+                display: block;
+                text-align: left;
+            }
+
+                .nav-menu ul ul li a:hover {
+                    background-color: #8c91b2;
+                }
+
+    .nav-menu ul li:hover > ul {
+        display: block;
+    }
+
+.link:hover,
+.active {
+    border-bottom: 2px solid #8c91b2;
+}
+/*Estilo a la barra de busqueda*/
+.search-container {
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+.search-box {
+    width: 300px;
+    padding: 10px 15px;
+    border: 2px solid #000000;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+}
+
+.search-button {
+    padding: 10px 20px;
+    border: 2px solid #000000;
+    background-color: #464664;
+    color: white;
+    border-radius: 0 25px 25px 0;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+    .search-button:hover {
+        background-color: #000000;
+    }
+
+.nav-button {
+    margin-left: auto;
+    display: flex; 
+    align-items: center; 
+    gap: 15px; 
+    line-height: normal; 
+}
+
+    .nav-button .btn {
+        width: 130px;
+        height: 40px;
+        font-weight: 500;
+        background: rgba(255, 255, 255, 0.3);
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        transition: .3s ease;
+        color: #110e21; 
+    }
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+
+.contenido-principal {
+    width: 100%;
+    margin: 40px 0;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    background: #2d3b58;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 3px solid black;
+    text-align: center;
+}
+
+    .contenido-principal h4 {
+        margin: 0 0 24px;
+        font-size: 1.75rem;
+        color: black;
+        display: inline-block;
+        padding: 7px;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+.categorias-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.tarjeta {
+    position: relative; 
+    display: block;
+    width: 220px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #333;
+    overflow: hidden;
+    transition: transform .2s, box-shadow .2s;
+}
+
+    .tarjeta:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+/* Badge en la esquina superior derecha */
+.badge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    background: #000;
+    color: #fff;
+    padding: 2px 6px;
+    font-size: .65rem;
+    text-transform: uppercase;
+    border-radius: 4px;
+    z-index: 1;
+}
+
+/* Imagen de la tarjeta */
+.thumb {
+    width: 100%;
+    height: 150px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Contenido interior */
+.body {
+    padding: 1rem;
+    text-align: center;
+}
+
+    .body h5 {
+        margin: .5rem 0;
+        font-size: 1rem;
+        font-weight: bold;
+    }
+
+/* Meta (servicio/provincia) */
+.meta {
+    font-size: .85rem;
+    color: #666;
+    margin-bottom: .5rem;
+}
+
+/* Estrellas */
+.stars {
+    font-size: 1rem;
+    color: #f5a623; /* amarillo típico */
+    margin-bottom: .75rem;
+    letter-spacing: .05em;
+}
+
+/* Botón estilo e‑commerce */
+.btn {
+    display: inline-block;
+    padding: .4rem 1rem;
+    border: 1px solid #333;
+    border-radius: 4px;
+    font-size: .9rem;
+    cursor: pointer;
+    transition: background .2s, color .2s;
+}
+
+    .btn:hover {
+        background: #333;
+        color: #fff;
+    }

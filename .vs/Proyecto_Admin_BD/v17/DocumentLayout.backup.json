@@ -1,0 +1,136 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9CC81CD-0474-4EF8-8A1F-ED0C520D10A7}|Capa_Datos\\Capa_Datos.csproj|c:\\users\\josej\\desktop\\cuc\\administracion base de datos\\proyecto\\proyecto final bd\\proyecto_admin_bd\\capa_datos\\clase_conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9CC81CD-0474-4EF8-8A1F-ED0C520D10A7}|Capa_Datos\\Capa_Datos.csproj|solutionrelative:capa_datos\\clase_conexion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\proyecto_admin_bd\\frm_miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|solutionrelative:proyecto_admin_bd\\frm_miperfil.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\proyecto_admin_bd\\frm_miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|solutionrelative:proyecto_admin_bd\\frm_miperfil.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9CC81CD-0474-4EF8-8A1F-ED0C520D10A7}|Capa_Datos\\Capa_Datos.csproj|C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\capa_datos\\clase_tabla_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A9CC81CD-0474-4EF8-8A1F-ED0C520D10A7}|Capa_Datos\\Capa_Datos.csproj|solutionrelative:capa_datos\\clase_tabla_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28C9FEFE-81C8-41F1-B4C4-633BCC42B333}|Capa_Neogcio\\Capa_Neogcio.csproj|C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\capa_neogcio\\clase_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28C9FEFE-81C8-41F1-B4C4-633BCC42B333}|Capa_Neogcio\\Capa_Neogcio.csproj|solutionrelative:capa_neogcio\\clase_usuarios.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\proyecto_admin_bd\\frm_login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|solutionrelative:proyecto_admin_bd\\frm_login.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\proyecto_admin_bd\\maestra_principal.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{D98EACA6-8AC3-4638-9E79-D078411E416A}|Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj|solutionrelative:proyecto_admin_bd\\maestra_principal.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Clase_Conexion.cs",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Capa_Datos\\Clase_Conexion.cs",
+              "RelativeDocumentMoniker": "Capa_Datos\\Clase_Conexion.cs",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Capa_Datos\\Clase_Conexion.cs",
+              "RelativeToolTip": "Capa_Datos\\Clase_Conexion.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCkAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-19T15:43:48.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FRM_Login.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\FRM_Login.aspx.cs",
+              "RelativeDocumentMoniker": "Proyecto_Admin_BD\\FRM_Login.aspx.cs",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\FRM_Login.aspx.cs",
+              "RelativeToolTip": "Proyecto_Admin_BD\\FRM_Login.aspx.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACMAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T23:35:27.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FRM_MiPerfil.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\FRM_MiPerfil.aspx.cs",
+              "RelativeDocumentMoniker": "Proyecto_Admin_BD\\FRM_MiPerfil.aspx.cs",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\FRM_MiPerfil.aspx.cs",
+              "RelativeToolTip": "Proyecto_Admin_BD\\FRM_MiPerfil.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF8AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-14T07:30:58.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Clase_Tabla_Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Capa_Datos\\Clase_Tabla_Usuarios.cs",
+              "RelativeDocumentMoniker": "Capa_Datos\\Clase_Tabla_Usuarios.cs",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Capa_Datos\\Clase_Tabla_Usuarios.cs",
+              "RelativeToolTip": "Capa_Datos\\Clase_Tabla_Usuarios.cs",
+              "ViewState": "AgIAABQBAAAAAAAAAAAQwCsBAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T23:07:59.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Clase_Usuarios.cs",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Capa_Neogcio\\Clase_Usuarios.cs",
+              "RelativeDocumentMoniker": "Capa_Neogcio\\Clase_Usuarios.cs",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Capa_Neogcio\\Clase_Usuarios.cs",
+              "RelativeToolTip": "Capa_Neogcio\\Clase_Usuarios.cs",
+              "ViewState": "AgIAAP8AAAAAAAAAAAAUwDQBAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-17T23:15:57.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FRM_MiPerfil.aspx",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\FRM_MiPerfil.aspx",
+              "RelativeDocumentMoniker": "Proyecto_Admin_BD\\FRM_MiPerfil.aspx",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\FRM_MiPerfil.aspx",
+              "RelativeToolTip": "Proyecto_Admin_BD\\FRM_MiPerfil.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-14T07:30:56.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Maestra_Principal.Master",
+              "DocumentMoniker": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\Maestra_Principal.Master",
+              "RelativeDocumentMoniker": "Proyecto_Admin_BD\\Maestra_Principal.Master",
+              "ToolTip": "C:\\Users\\josej\\Desktop\\cuc\\administracion base de datos\\proyecto\\Proyecto Final BD\\Proyecto_Admin_BD\\Proyecto_Admin_BD\\Maestra_Principal.Master",
+              "RelativeToolTip": "Proyecto_Admin_BD\\Maestra_Principal.Master",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-08-01T23:51:25.373Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

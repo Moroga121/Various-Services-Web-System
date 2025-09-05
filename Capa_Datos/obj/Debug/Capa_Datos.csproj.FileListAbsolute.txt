@@ -1,0 +1,54 @@
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Datos\obj\Debug\Capa_Datos.pdb

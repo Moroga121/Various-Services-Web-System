@@ -1,0 +1,289 @@
+﻿/* Fondo general y estilo body */
+body {
+    background: url("imagenes/fondo.png") no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+.contenedor-formulario {
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+}
+
+/* Contenedor principal formulario */
+.formulario-solicitud {
+    background-color: rgba(140, 145, 178, 0.95);
+    padding: 20px 25px;
+    border-radius: 0 0 12px 12px;
+    border: 1px solid #444;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    flex-shrink: 0;
+}
+
+    .formulario-solicitud div[id] {
+        margin-bottom: 14px;
+    }
+
+    .formulario-solicitud label,
+    .etiqueta,
+    .formulario-campos label {
+        display: block;
+        font-weight: bold;
+        color: #f0f0f0;
+        margin-bottom: 5px;
+        font-size: 14px;
+    }
+
+/* Título principal */
+#Título {
+    background-color: rgba(50, 50, 80, 0.9);
+    text-align: center;
+    border-radius: 12px 12px 0 0;
+    width: 100%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Campos de entrada */
+.input-text,
+.campo select {
+    padding: 8px 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+    .input-text:focus {
+        border-color: #5c9ded;
+        box-shadow: 0 0 6px rgba(92, 157, 237, 0.4);
+        outline: none;
+    }
+
+/* Calendario */
+.aspNet-Calendar {
+    background-color: #fefefe;
+    border-radius: 6px;
+    padding: 8px;
+    width: 100%;
+    border: 1px solid #ccc;
+}
+
+/* Agrupación de campos */
+.formulario-campos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Botones */
+.botones {
+    grid-column: span 2;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-top: 20px;
+}
+
+.aspNet-Button,
+.boton input[type="submit"],
+.boton button,
+.boton .aspNet-Button {
+    padding: 10px 25px;
+    background-color: #5c9ded;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 5px;
+}
+
+    .aspNet-Button:hover,
+    .boton input[type="submit"]:hover,
+    .boton button:hover,
+    .boton .aspNet-Button:hover {
+        background-color: #3b7dd8;
+    }
+
+/* Mensaje de error */
+.labelerror {
+    margin-top: 20px;
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Contenedor flex que acomoda formulario y tabla lado a lado */
+#contenedor-flex {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: flex-start;
+    max-width: 1400px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+/* Contenedor tabla */
+#Tabla
+{
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 20px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.04);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    flex-shrink: 0;
+}
+
+/* Estilo con ancho fijo para que funcione el scroll horizontal */
+.gridview-estilo {
+    width: 900px; /* Ancho fijo */
+    min-width: 700px;
+    font-size: 14px;
+    border-collapse: collapse;
+}
+
+    .gridview-estilo th {
+        background-color: #2f2f5f;
+        color: white;
+        padding: 10px;
+        text-align: center;
+    }
+
+    .gridview-estilo td {
+        padding: 10px;
+        text-align: center;
+        background-color: #f9f9f9;
+        border: 1px solid #ccc;
+    }
+
+    .gridview-estilo tr:nth-child(even) td {
+        background-color: #e6e6f5;
+    }
+
+    .gridview-estilo tr:hover td {
+        background-color: #d0d8f0;
+    }
+
+    .gridview-estilo .SelectedRowStyle {
+        background-color: #000099 !important;
+        color: white !important;
+        font-weight: bold;
+    }
+
+    .gridview-estilo .PagerStyle {
+        background-color: #999;
+        color: black;
+        padding: 8px;
+    }
+
+    .gridview-estilo .FooterStyle {
+        background-color: #cccccc;
+        font-weight: bold;
+    }
+
+/* Estilo para lista de estrellas */
+.rating {
+    direction: rtl;
+    unicode-bidi: bidi-override;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    gap: 5px;
+}
+
+    .rating input[type="radio"] {
+        display: none;
+    }
+
+    .rating label,
+    .rating .aspNet-Label {
+        font-size: 30px;
+        color: #ccc;
+        cursor: pointer;
+        transition: color 0.3s ease;
+    }
+
+    .rating input[type="radio"]:checked ~ label,
+    .rating input[type="radio"]:checked ~ .aspNet-Label {
+        color: gold;
+    }
+
+    .rating label:hover,
+    .rating label:hover ~ label,
+    .rating .aspNet-Label:hover,
+    .rating .aspNet-Label:hover ~ .aspNet-Label {
+        color: gold;
+    }
+
+/* Botón de inicio */
+.btn-home {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    padding: 10px 18px;
+    background: linear-gradient(135deg, #4a90e2, #357ab8);
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    z-index: 200;
+}
+
+    .btn-home:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+/* ----------- MEDIA PARA RESPONSIVE ----------- */
+@media (max-width: 900px) {
+    #contenedor-flex {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gridview-estilo {
+        font-size: 12px;
+    }
+
+    .formulario-solicitud,
+    #Título {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .btn-home {
+        font-size: 0.9rem;
+        padding: 8px 14px;
+        top: 10px;
+        left: 10px;
+    }
+
+    .rating label,
+    .rating .aspNet-Label {
+        font-size: 24px;
+    }
+}

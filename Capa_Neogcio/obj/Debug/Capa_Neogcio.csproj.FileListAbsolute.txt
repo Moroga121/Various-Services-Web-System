@@ -1,0 +1,81 @@
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\PC\Downloads\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\PC\Pictures\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\PC\Desktop\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\PC\Desktop\Proyecto Final BD\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Neogcio.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\bin\Debug\Capa_Datos.pdb
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.AssemblyReference.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.csproj.CoreCompileInputs.cache
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neo.E4AAE285.Up2Date
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.dll
+C:\Users\josej\Desktop\cuc\administracion base de datos\proyecto\Proyecto Final BD\Proyecto_Admin_BD\Capa_Neogcio\obj\Debug\Capa_Neogcio.pdb

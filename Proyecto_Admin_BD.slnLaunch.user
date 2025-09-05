@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Proyecto_Admin_BD\\Proyecto_Admin_BD.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

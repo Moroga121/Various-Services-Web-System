@@ -1,0 +1,121 @@
+﻿/* Reset básico y fuente */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo general */
+body {
+    min-height: 100vh;
+}
+
+.form-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    position: relative;
+    padding-bottom: 10px;
+}
+
+
+/* Contenedor principal */
+.wrapper {
+    border: 2px solid black;
+    box-shadow: 4px 10px 10px rgba(0, 0, 0, 0.2);
+    padding: 16px;
+    border-radius: 8px;
+    background-color: #464664;
+    max-width: 1000px;
+    width: 100%;
+    display: flex;
+    gap: 5px;
+}
+
+.casillas {
+    background-color: #8c91b2;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    flex: 1; 
+}
+.mensaje-bienvenida {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.mensaje-bienvenida h1 {
+    color: #333366;
+}
+
+    .mensaje-bienvenida p {
+        text-align: center;
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+/* Botones navegación */
+.nav-button .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.7);
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+    .nav-button .btn:hover {
+        background: rgba(255,255,255,0.5);
+    }
+
+/* Inputs */
+.input-box {
+    margin-bottom: 15px;
+}
+
+    .input-box input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+
+        .input-box input:focus {
+            border-color: #007bff;
+            outline: none;
+            box-shadow: 0 0 5px rgba(0,123,255,0.3);
+        }
+
+/* Estilos simples para links */
+a {
+    color: #007bff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    a:hover {
+        text-decoration: underline;
+    }
+
+.labelerror {
+    color: #dc3545;
+    font-size: medium;
+    font-weight: bold;
+}
+.logo {
+    text-align: center;
+    width: 100%;
+    height: 180px;
+}
